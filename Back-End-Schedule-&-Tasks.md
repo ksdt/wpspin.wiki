@@ -1,3 +1,9 @@
+## Schedule:
+* Wk1 = Create repo
+      = Look into creating plugin
+
+* Wk2 = Fix and push website changes by **04/09**
+
 ## Languages Needed:
 * PHP
 * Javascript
